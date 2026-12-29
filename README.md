@@ -1,4 +1,4 @@
-# GlobalTech Retail Multi-Lingual Chatbot Prototype
+# Globaltech Multilingual Chatbot Prototype
 
 Strategy memo and Gemini API prototype for the GlobalTech Retail support chatbot upgrade.
 
